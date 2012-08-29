@@ -1,1 +1,1 @@
-Welcome to the XPCC wiki!
+[Developer Summit 2012.](https://github.com/roboterclubaachen/xpcc/wiki/Developer-Summit-August-2012)
