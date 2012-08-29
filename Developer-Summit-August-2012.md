@@ -1,14 +1,13 @@
-
 Developer Summit
 ================
 
 Format
 ------
 
-Use MarkDown for formatting text in documentation.
+Use reStructuredText for formatting text in documentation.
 
 Doxygen not very useful for non-code documentation.
-Installation, use of, examples, etc. should use external system.
+Installation, use of, examples, etc. should be done in HTML with a good CSS.
 
 Git-Flow
 --------
@@ -37,8 +36,8 @@ New Folder Structure
 			- avr32
 			- cortex-m0
 				- st
-				- generic
 				- nxp
+				- generic
 			- cortex-m3
 			- cortex-m4
 		- peripheral
@@ -65,8 +64,9 @@ New Folder Structure
 			- (ethernet)
 			- (rng)
 			- (crypto)
-	- interfaces
+	- interfaces (was driver)
 		- clock, uart, spi, etc.
+- processing (was workflow)
 
 Interfaces
 ----------
@@ -75,7 +75,7 @@ Common interface classes only visible for doxygen, use preprocessor to remove cl
 Every interface class has an initialize() method, that must be called first for proper operation.
 Further configuration for a specific purpose is done by calling configure{Purpose}(multiple parameters) methods.
 Simply changing parameters is done by calling set{Parameter}(parameter) methods.
-
+To clear or reset interrupt flags use acknowledgeInterruptFlag() since it describes the intention, rather than a hardware status change, which is specific to the implementation.
 
 Uart, Buffered and Non-Buffered
 -------------------------------
@@ -240,7 +240,3 @@ ADC
 	startConversion();
 	isConversionFinished();
 	getResult();
-
-to clear or reset interrupt flags use
-acknowledgeInterruptFlag();
-since it describes the intention, rather than a hardware status change.
