@@ -4,10 +4,11 @@ Developer Summit
 Format
 ------
 
-Use reStructuredText for formatting text in documentation.
+Use markdown for formatting text in documentation.
 
 Doxygen not very useful for non-code documentation.
 Installation, use of, examples, etc. should be done in HTML with a good CSS.
+See xpcc-doc repository.
 
 Git-Flow
 --------
@@ -24,6 +25,8 @@ Namespaces
 - lpc
 - atmega
 - xmega
+
+[done]
 
 New Folder Structure
 --------------------
@@ -67,6 +70,8 @@ New Folder Structure
 	- interfaces (was driver)
 		- clock, uart, spi, etc.
 - processing (was workflow)
+
+[processing has been renamed]
 
 Interfaces
 ----------
@@ -157,6 +162,7 @@ I2C Delegate
 is okay, restructure Starting, Reading, Writing struct to reduce size on 32bit systems.
 started() -> starting().
 
+[done]
 
 GPIO
 ----
