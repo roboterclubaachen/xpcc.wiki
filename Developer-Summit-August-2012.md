@@ -31,45 +31,46 @@ Namespaces
 New Folder Structure
 --------------------
 
-- architecture
-	- platform
-		- linker
-		- core
-			- avr
-			- avr32
-			- cortex-m0
-				- st
-				- nxp
-				- generic
-			- cortex-m3
-			- cortex-m4
-		- peripheral
-			- uart
-				- lpc11_13
-				- lpc1700
-				- avr
-				- generic
-			- spi
-			- i2c
-			- (memory_controller (better name? external_memory))
-			- can
-			- timer
-			- wdt
-			- gdio
-			- (dma)
-			- adc
-			- (dac)
-			- (interrupt)
-			- flash
-			- (usb)
-			- (clock)
-			- (sdio)
-			- (ethernet)
-			- (rng)
-			- (crypto)
-	- interfaces (was driver)
-		- clock, uart, spi, etc.
-- processing (was workflow)
+	.
+	├── architecture
+	│   ├── platform
+	│   │   ├── linker
+	│   │   ├── core
+	│   │   │   ├── avr
+	│   │   │   ├── avr32
+	│   │   │   ├── cortex-m0
+	│   │   │   │   ├── st
+	│   │   │   │   ├── nxp
+	│   │   │   │   └── generic
+	│   │   │   ├── cortex-m3
+	│   │   │   └── cortex-m4
+	│   │   └── peripheral
+	│   │       ├── uart
+	│   │       │   ├── lpc11_13
+	│   │       │   ├── lpc1700
+	│   │       │   ├── avr
+	│   │       │   └── generic
+	│   │       ├── spi
+	│   │       ├── i2c
+	│   │       ├── (memory_controller (better name? external_memory))
+	│   │       ├── can
+	│   │       ├── timer
+	│   │       ├── wdt
+	│   │       ├── gdio
+	│   │       ├── (dma)
+	│   │       ├── adc
+	│   │       ├── (dac)
+	│   │       ├── (interrupt)
+	│   │       ├── flash
+	│   │       ├── (usb)
+	│   │       ├── (clock)
+	│   │       ├── (sdio)
+	│   │       ├── (ethernet)
+	│   │       ├── (rng)
+	│   │       └── (crypto)
+	│   └── interfaces (was driver)
+	│       └── clock, uart, spi, etc.
+	└──  processing (was workflow)
 
 [processing has been renamed]
 
