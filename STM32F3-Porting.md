@@ -12,7 +12,7 @@ This page aims to document the effort of porting XPCC to the new STM32F3 series.
 * Comparator
 
 ## Being worked on
-* Timer [ekiwi] (_while all new features are implemented in regs in a backwards compatible way, the port mapping needs to be checked_)
+* Timer [ekiwi]
 
 ## To Do
 * Opamps (_not high priority, if you need this feature we would appreciate any help we can get in bringing this to XPCC_)
