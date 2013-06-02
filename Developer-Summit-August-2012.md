@@ -4,7 +4,7 @@ Developer Summit
 Format
 ------
 
-Use markdown for formatting text in documentation.
+Use reStructuredText for formatting text in documentation.
 
 Doxygen not very useful for non-code documentation.
 Installation, use of, examples, etc. should be done in HTML with a good CSS.
