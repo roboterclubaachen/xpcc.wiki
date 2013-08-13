@@ -1,0 +1,15 @@
+## Quick and dirty ToDo list 
+
+Goal for XPCC NextGen:
+
+- separate GPIO configure method instead of abusing setOutput and setInput.
+- GPIO Port templates using startPin and Width with assert (done for AVR8)
+- GPIO add mask and pin constexpr for all pins.
+- generate Linkerscripts per Jinja2 template as well (for ARM targets only)
+- global parameters similar to driver parameters
+- replace all resetInterruptFlag with acknowledgeInterruptFlag
+
+Nice to have for XPCC NG:
+
+- test feasibility of Doxygen group for platforms
+- a tool to show local support for platform (scons show_device or something)
