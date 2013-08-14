@@ -8,6 +8,7 @@ Goal for XPCC NextGen:
 - generate Linkerscripts per Jinja2 template as well (for ARM targets only)
 - global parameters similar to driver parameters
 - replace all resetInterruptFlag with acknowledgeInterruptFlag
+- move all xpcc/examples into xpcc/tests and write **actual** e-x-a-m-p-l-e-s
 
 Nice to have for XPCC NG:
 
