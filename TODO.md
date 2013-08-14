@@ -9,6 +9,7 @@ Goal for XPCC NextGen:
 - global parameters similar to driver parameters
 - replace all resetInterruptFlag with acknowledgeInterruptFlag
 - move all xpcc/examples into xpcc/tests and write **actual** e-x-a-m-p-l-e-s
+- implement new SpiMaster interface and rewrite the drivers for it (like I2cMaster)
 
 Nice to have for XPCC NG:
 
