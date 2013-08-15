@@ -10,6 +10,7 @@ Goal for XPCC NextGen:
 - replace all resetInterruptFlag with acknowledgeInterruptFlag
 - move all xpcc/examples into xpcc/tests and write **actual** e-x-a-m-p-l-e-s
 - implement new SpiMaster interface and rewrite the drivers for it (like I2cMaster)
+- Refactor display drivers to remove PORT drivers and replace with DataBus drivers
 
 Nice to have for XPCC NG:
 
