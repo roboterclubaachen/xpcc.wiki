@@ -11,9 +11,10 @@ Goal for XPCC NextGen:
 - move all xpcc/examples into xpcc/tests and write **actual** e-x-a-m-p-l-e-s
 - implement new SpiMaster interface and rewrite the drivers for it (like I2cMaster)
 - Refactor display drivers to remove PORT drivers and replace with DataBus drivers
-- Talk about common ADC interface (next Tuesday! 2013-08-20)
+- Talk about common ADC interface (next Tuesday! 2013-08-27)
 
 Nice to have for XPCC NG:
 
 - test feasibility of Doxygen group for platforms
 - a tool to show local support for platform (scons show_device or something)
+- Find a way to only have the project.cfg file, the SConstruct file is kinda redundant
