@@ -12,6 +12,7 @@ Goal for XPCC NextGen:
 - implement new SpiMaster interface and rewrite the drivers for it (like I2cMaster)
 - Refactor display drivers to remove PORT drivers and replace with DataBus drivers
 - Talk about common ADC interface (next Tuesday! 2013-08-27)
+- rename driver xmls from the driver_folder_name.xml to to driver.xml
 
 Nice to have for XPCC NG:
 
