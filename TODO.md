@@ -23,3 +23,4 @@ Nice to have for XPCC NG:
 - test feasibility of Doxygen group for platforms
 - a tool to show local support for platform (scons show_device or something)
 - Find a way to only have the project.cfg file, the SConstruct file is kinda redundant
+- add build counter to scons tools (increase by one every time project is build, add to defines given to project files with `-D` option)
