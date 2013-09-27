@@ -17,6 +17,7 @@ Goal for XPCC NextGen:
     - parameters without `instances` are global, i.e. driver specific
     - parameters with `instances` exist once per instance
     - users can override parameters through a `parameters` section in `project.cfg`
+- remove *architecture* tag in project.cfg as it is redundant now with DeviceIdentifier
 
 Nice to have for XPCC NG:
 
