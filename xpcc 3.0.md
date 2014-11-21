@@ -1,4 +1,4 @@
-This is a preliminary draft, which has no binding effect for xpcc 3.0 (yet).
+This is a preliminary draft for xpcc 3.0.
 
 ## File structure
 
@@ -6,11 +6,12 @@ A list of stuff that needs to be moved, renamed, added or deleted:
 
 ### Tests
 
+
 - `/tests` ~> `tests/integration` or delete
 - `/examples` ~> `tests/integration`
 - `/release/tests` ~> `/tests/compilation`
 
-Create new examples from scratch in `/examples`
+Create new examples from scratch in `/examples`.
 
 ### Architecture
 
