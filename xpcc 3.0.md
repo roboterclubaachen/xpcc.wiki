@@ -1,5 +1,10 @@
 This is a preliminary draft for xpcc 3.0.
 
+## Coding Conventions
+
+- [ ] Remove a whole lot of trailing whitespace.
+- [ ] Replace **all** old license headers, also in python files
+
 ## File structure
 
 A list of stuff that needs to be moved, renamed, added or deleted:
