@@ -3,7 +3,8 @@ This is a preliminary draft for xpcc 3.0.
 ## Coding Conventions
 
 - [ ] Remove a whole lot of trailing whitespace.
-- [ ] Replace **all** old license headers, also in python files
+- [ ] Replace **all** old license headers, also in python filesdd
+- [ ] replace Windows new lines (`find . -type f -exec dos2unix {} \;`)
 
 ## File structure
 
