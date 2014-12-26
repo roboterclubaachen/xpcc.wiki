@@ -26,24 +26,24 @@ Create new examples from scratch in `/examples`.
 
 - [ ] `/src/xpcc/architecture/peripheral` ~> `/src/xpcc/architecture/interface`
 - [ ] `/src/xpcc/architecture/platform/peripheral` ~> `/src/xpcc/architecture/platform/driver`
-- [ ] `/src/xpcc/architecture/platform/core` ~> `/src/xpcc/architecture/platform/driver/core`
+- [x] `/src/xpcc/architecture/platform/core` ~> `/src/xpcc/architecture/platform/driver/core`
 
-- [ ] `/src/xpcc/communication/can/canusb*` ~> `/src/xpcc/architecture/platform/driver/can/canusb*`
+- [x] `/src/xpcc/communication/can/canusb*` ~> `/src/xpcc/architecture/platform/driver/can/canusb*`
 
-- [ ] Move the driver from `/src/xpcc/architecture/platform/hosted` into `/src/xpcc/architecture/platform/driver`.
+- [x] Move the driver from `/src/xpcc/architecture/platform/hosted` into `/src/xpcc/architecture/platform/driver`.
 
 - [ ] Rename all `software` folders inside drivers to `generic`.
 
 ### Device Files
 
-- [ ] `/src/xpcc/architecture/platform/xml` ~> `/src/xpcc/architecture/platform/devices`
+- [x] `/src/xpcc/architecture/platform/xml` ~> `/src/xpcc/architecture/platform/devices`
 
 - [ ] `<device platform=... family=... name=... pin_id=... size_id=...>` ~>
 `<device platform=... family=... name=... pin-id=... size-id=...>`
 
 Create device files for hosted:
-- [ ] linux.xml
-- [ ] osx.xml
+- [x] linux.xml
+- [x] osx.xml
 - [ ] windows.xml (?)
 
 ### Graveyard
