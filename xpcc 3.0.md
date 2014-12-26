@@ -24,7 +24,7 @@ Create new examples from scratch in `/examples`.
 
 - [ ] `/src/xpcc/architecture/*.hpp.in` ~> `/templates`
 
-- [ ] `/src/xpcc/architecture/peripheral` ~> `/src/xpcc/architecture/interface`
+- [x] `/src/xpcc/architecture/peripheral` ~> `/src/xpcc/architecture/interface`
 - [ ] `/src/xpcc/architecture/platform/peripheral` ~> `/src/xpcc/architecture/platform/driver`
 - [x] `/src/xpcc/architecture/platform/core` ~> `/src/xpcc/architecture/platform/driver/core`
 
@@ -32,7 +32,7 @@ Create new examples from scratch in `/examples`.
 
 - [x] Move the driver from `/src/xpcc/architecture/platform/hosted` into `/src/xpcc/architecture/platform/driver`.
 
-- [ ] Rename all `software` folders inside drivers to `generic`.
+- [x] Rename all `software` folders inside drivers to `generic`.
 
 ### Device Files
 
