@@ -25,7 +25,7 @@ Create new examples from scratch in `/examples`.
 - [ ] `/src/xpcc/architecture/*.hpp.in` ~> `/templates`
 
 - [x] `/src/xpcc/architecture/peripheral` ~> `/src/xpcc/architecture/interface`
-- [ ] `/src/xpcc/architecture/platform/peripheral` ~> `/src/xpcc/architecture/platform/driver`
+- [x] `/src/xpcc/architecture/platform/peripheral` ~> `/src/xpcc/architecture/platform/driver`
 - [x] `/src/xpcc/architecture/platform/core` ~> `/src/xpcc/architecture/platform/driver/core`
 
 - [x] `/src/xpcc/communication/can/canusb*` ~> `/src/xpcc/architecture/platform/driver/can/canusb*`
