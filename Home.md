@@ -2,4 +2,4 @@
 
 [Porting XPCC to STM32F3](https://github.com/roboterclubaachen/xpcc/wiki/STM32F3-Porting)
 
-[XPCC NextGen ToDo List](https://github.com/roboterclubaachen/xpcc/wiki/TODO)
+[XPCC 3.0 ToDo List](https://github.com/roboterclubaachen/xpcc/wiki/xpcc-3.0)
