@@ -1,5 +1,7 @@
 ## Quick and dirty ToDo list 
 
+See the [xpcc 3.0 TODO list as well.](https://github.com/roboterclubaachen/xpcc/wiki/xpcc-3.0)
+
 Goal for XPCC NextGen:
 
 - separate GPIO configure method instead of abusing setOutput and setInput **[done for AVR, STM32]**.
@@ -7,9 +9,9 @@ Goal for XPCC NextGen:
 - GPIO add mask and pin constexpr for all pins **[done for AVR, STM32]**.
 - generate Linkerscripts per Jinja2 template as well (for ARM targets only)
 - global parameters similar to driver parameters
-- replace all resetInterruptFlag with acknowledgeInterruptFlag
+- replace all resetInterruptFlag with acknowledgeInterruptFlag **[done]**
 - move all xpcc/examples into xpcc/tests and write **actual** e-x-a-m-p-l-e-s
-- implement new SpiMaster interface and rewrite the drivers for it (like I2cMaster)
+- implement new SpiMaster interface and rewrite the drivers for it (like I2cMaster) **[done]**
 - Refactor display drivers to remove PORT drivers and replace with DataBus drivers
 - Talk about common ADC interface (sometime soon...)
 - rename driver xmls from the driver_folder_name.xml to to driver.xml **[done]**
