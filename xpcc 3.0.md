@@ -6,6 +6,11 @@ This is a preliminary draft for xpcc 3.0.
 - [ ] Replace **all** old license headers, also in python files
 - [ ] replace Windows new lines (`find . -type f -exec dos2unix {} \;`)
 
+## Features
+
+- [ ] generate Linkerscripts per Jinja2 template as well (for ARM targets only)
+- [ ] formalize transport layer interfaces like in `driver/bus`
+
 ## File structure
 
 A list of stuff that needs to be moved, renamed, added or deleted:
