@@ -10,6 +10,7 @@ This is a preliminary draft for xpcc 3.0.
 
 - [ ] generate Linkerscripts per Jinja2 template as well (for ARM targets only)
 - [ ] formalize transport layer interfaces like in `driver/bus`
+- [ ] Library builder (@dergraaf)
 
 ## File structure
 
