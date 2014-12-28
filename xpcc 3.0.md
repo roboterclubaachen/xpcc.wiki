@@ -6,11 +6,11 @@ This is a preliminary draft for xpcc 3.0.
 - [ ] Replace **all** old license headers, also in python files
 - [ ] replace Windows new lines (`find . -type f -exec dos2unix {} \;`)
 
-## Features
+## Build System
 
 - [ ] generate Linkerscripts per Jinja2 template as well (for ARM targets only)
-- [ ] formalize transport layer interfaces like in `driver/bus`
 - [ ] Library builder (@dergraaf)
+- [ ] Fix device identifier mess
 
 ## File structure
 
@@ -27,8 +27,6 @@ Create new examples from scratch in `/examples`.
 ### Architecture
 
 - [ ] `/src/xpcc/architecture/generated_platform_*` ~> outside of xpcc (with library builder)
-
-- [ ] `/src/xpcc/architecture/*.hpp.in` ~> `/templates`
 
 - [x] `/src/xpcc/architecture/peripheral` ~> `/src/xpcc/architecture/interface`
 - [x] `/src/xpcc/architecture/platform/peripheral` ~> `/src/xpcc/architecture/platform/driver`
@@ -50,7 +48,7 @@ Create new examples from scratch in `/examples`.
 Create device files for hosted:
 - [x] linux.xml
 - [x] osx.xml
-- [ ] windows.xml (?)
+- [ ] windows.xml (nope)
 
 ### Graveyard
 
