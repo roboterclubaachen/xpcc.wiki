@@ -78,7 +78,7 @@ All platform implementations have been updated accordingly.
 
 We have a heapless coroutine implementation now, which was the missing piece in the puzzle for enabling cooperative multitasking for all device drivers (and probably even more fields of application).
 Coroutine allow nesting, either inside their own class or outside classes.
-More information on our coroutines [is available here](http://develop.xpcc.io/api/group__coroutine.html##details).
+More information on our coroutines [is available here](http://develop.xpcc.io/api/group__coroutine.html#details).
 
 Our implementation require you subclass `xpcc::co::Coroutine` or `xpcc::co::NestedCoroutine<levels>` and implement your coroutines in this class.
 Since these classes are heapless, the same limitations on using local variables apply as in Protothreads.
