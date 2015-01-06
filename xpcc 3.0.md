@@ -6,6 +6,12 @@ This is a preliminary draft for xpcc 3.0.
 - [ ] Replace **all** old license headers, also in python files
 - [ ] replace Windows new lines (`find . -type f -exec dos2unix {} \;`)
 
+## Unittests
+
+- [ ] Get tests running on external target devices
+- [ ] Use [googletest](https://code.google.com/p/googletest/) (?)
+- [ ] [Color Code failures](http://programmers.stackexchange.com/questions/58248/what-is-the-value-of-checking-in-failing-unit-tests)
+
 ## Build System
 
 - [ ] generate Linkerscripts per Jinja2 template as well (for ARM targets only)
