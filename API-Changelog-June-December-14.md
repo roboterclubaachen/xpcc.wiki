@@ -76,25 +76,26 @@ All platform implementations have been updated accordingly.
 
 ## Coroutines
 
-We have a heapless coroutine implementation now, which was the missing piece in the puzzle for enabling cooperative multitasking for all device drivers (and probably even more fields of application).
+We have a stackless coroutine implementation now, which was the missing piece in the puzzle for enabling cooperative multitasking for all device drivers (and probably even more fields of application).
 Coroutine allow nesting, either inside their own class or outside classes.
 More information on our coroutines [is available here](http://develop.xpcc.io/api/group__coroutine.html#details).
 
-Our implementation require you subclass `xpcc::co::Coroutine` or `xpcc::co::NestedCoroutine<levels>` and implement your coroutines in this class.
-Since these classes are heapless, the same limitations on using local variables apply as in Protothreads.
-Coroutines are mutually exclusive, so only one coroutine of one class can run at the same time.
+Our implementation require you subclass `xpcc::co::NestedCoroutine<levels>` and implement your coroutines in this class.
+Since these classes are stackless, the same limitations on using local variables apply as in Protothreads.
+Nested Coroutines are mutually exclusive, so only one coroutine of one class can run at the same time.
+You can subclass `xpcc::co::Coroutines<number_of_methods>` for independent coroutines.
 
 Example from TMP102:
 
 ```c++
 xpcc::co::Result<bool>
-xpcc::Tmp102<I2cMaster>::startConversion(void *ctx)
+xpcc::Tmp102<I2cMaster>::startConversion()
 {
-	CO_BEGIN(ctx);
+	CO_BEGIN();
 
 	config_msb.set(Config1::OneShot);
 
-	if ( CO_CALL(writeConfiguration(ctx, 2)) )
+	if ( CO_CALL(writeConfiguration(2)) )
 	{
 		config_msb.reset(Config1::OneShot);
 		CO_RETURN(true);
