@@ -54,7 +54,7 @@ Create new examples from scratch in `/examples`.
 Create device files for hosted:
 - [x] linux.xml
 - [x] osx.xml
-- [ ] windows.xml (nope)
+- [x] windows.xml
 
 ### Graveyard
 
