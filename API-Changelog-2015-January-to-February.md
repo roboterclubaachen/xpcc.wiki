@@ -79,6 +79,8 @@ For the user/developer nothing changes.
 
 ## XPCC (the protocol)
 
+Related [issue on case-sensitivity](https://github.com/roboterclubaachen/xpcc/issues/21) in the XPCC xml files.
+
 #### Enums
 
 can now be weakly- or strongly-typed, and may have an underlying type:
@@ -166,4 +168,3 @@ This will place all generated communications into the `custom::` namespace.
 A new device file for the STM32F401RE was added.
 
 Work is in progress on the branch `feature/stm32_cube_update` to update the device file generator to source the new, more consistent STM32 memory maps for our device files.
-
