@@ -11,7 +11,7 @@ The API documentation of the develop branch [is available here](http://develop.x
 
 ## Virtual Machine
 
-We built a [virtual machine managed by Vagrant](https://github.com/roboterclubaachen/rca-vm/), which contains all the tools for compiling xpcc.
+We build a [virtual machine managed by Vagrant](https://github.com/roboterclubaachen/rca-vm/), which contains all the tools for compiling xpcc.
 If you have VirtualBox and Vagrant installed, you may simply boot the VM like this:
 
 ``` bash
@@ -76,26 +76,25 @@ All platform implementations have been updated accordingly.
 
 ## Coroutines
 
-We have a stackless coroutine implementation now, which was the missing piece in the puzzle for enabling cooperative multitasking for all device drivers (and probably even more fields of application).
+We have a heapless coroutine implementation now, which was the missing piece in the puzzle for enabling cooperative multitasking for all device drivers (and probably even more fields of application).
 Coroutine allow nesting, either inside their own class or outside classes.
 More information on our coroutines [is available here](http://develop.xpcc.io/api/group__coroutine.html#details).
 
-Our implementation require you subclass `xpcc::co::NestedCoroutine<levels>` and implement your coroutines in this class.
-Since these classes are stackless, the same limitations on using local variables apply as in Protothreads.
-Nested Coroutines are mutually exclusive, so only one coroutine of one class can run at the same time.
-You can subclass `xpcc::co::Coroutines<number_of_methods>` for independent coroutines.
+Our implementation require you subclass `xpcc::co::Coroutine` or `xpcc::co::NestedCoroutine<levels>` and implement your coroutines in this class.
+Since these classes are heapless, the same limitations on using local variables apply as in Protothreads.
+Coroutines are mutually exclusive, so only one coroutine of one class can run at the same time.
 
 Example from TMP102:
 
 ```c++
 xpcc::co::Result<bool>
-xpcc::Tmp102<I2cMaster>::startConversion()
+xpcc::Tmp102<I2cMaster>::startConversion(void *ctx)
 {
-	CO_BEGIN();
+	CO_BEGIN(ctx);
 
 	config_msb.set(Config1::OneShot);
 
-	if ( CO_CALL(writeConfiguration(2)) )
+	if ( CO_CALL(writeConfiguration(ctx, 2)) )
 	{
 		config_msb.reset(Config1::OneShot);
 		CO_RETURN(true);
