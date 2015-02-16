@@ -1,5 +1,3 @@
-# xpcc API Changelog June-December '14
-
 Contact: Niklas
 
 ## Documentation
