@@ -11,7 +11,7 @@ The API documentation of the develop branch [is available here](http://develop.x
 
 ## Virtual Machine
 
-We build a [virtual machine managed by Vagrant](https://github.com/roboterclubaachen/rca-vm/), which contains all the tools for compiling xpcc.
+We built a [virtual machine managed by Vagrant](https://github.com/roboterclubaachen/rca-vm/), which contains all the tools for compiling xpcc.
 If you have VirtualBox and Vagrant installed, you may simply boot the VM like this:
 
 ``` bash
