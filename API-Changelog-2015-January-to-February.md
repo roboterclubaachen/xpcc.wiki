@@ -102,7 +102,7 @@ In addition, the stream operators for these enum have been overloaded, so that a
 The (in-)famous xpcc Postman can now service actions as coroutines.
 
 In your component description simply declare the call to be a `coroutine` and the postman will call it as such.
-Simply callback may be explicitly declared as well, however, they are set by default if no declaration is done.
+The simple "classical" callbacks may be explicitly declared as well, however, they are set by default if no declaration is done.
 
 ```xml
 <component name="Switch Point" extends="component">
