@@ -145,6 +145,8 @@ CO_RETURN(true);	// positive response with payload Bool
 
 This will prevent the user from forgetting to send a response at all. Negative responses with payload are not allowed (nor possible).
 
+**The Postman now has a `update()`  method, which needs to be added to the main loop, if any actions are t be serviced as coroutines!**
+
 #### Custom namespaces
 
 Previously, the default namespace of all generated communications was `robot::*`. This was inappropriate for use outside of robotic application, so now this default namespace can be explicitly overridden with a custom one.
