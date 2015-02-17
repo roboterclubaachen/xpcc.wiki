@@ -171,4 +171,6 @@ This will place all generated communications into the `custom::` namespace.
 
 A new device file for the STM32F401RE was added.
 
+A (empty) windows device file has been added, so that compiling for hosted is theoretically possible.
+
 Work is in progress on the branch `feature/stm32_cube_update` to update the device file generator to source the new, more consistent STM32 memory maps for our device files.
