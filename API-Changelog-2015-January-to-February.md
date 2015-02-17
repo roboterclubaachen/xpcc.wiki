@@ -109,7 +109,7 @@ The simple "classical" callbacks may be explicitly declared as well, however, th
 		<actions>
 			<action name="coroutine one" id="0x01" call="coroutine"/>
 			<action name="coroutine two" id="0x02" parameterType="Bool" returnType="Bool" call="coroutine"/>
-			<action name="simple" id="0x03" call="simple"/>
+			<action name="simple" id="0x03" parameterType="Bool" call="simple"/>
 			<action name="default is simple" id="0x04"/>
 			...
 		</actions>
@@ -128,11 +128,13 @@ xpcc::ActionResponse< packet::Bool >
 actionCoroutineTwo(const packet::Bool &boolean);
 
 void
-actionSimple(const xpcc::ResponseHandle &handle);
+actionSimple(const xpcc::ResponseHandle &handle, const packet::Bool *boolean);
 
 void
 actionDefaultIsSimple(const xpcc::ResponseHandle &handle);
 ```
+
+Notice that for coroutine callbacks the parameter payload is given as a reference, but for simple callbacks it is currently given as a pointer. The latter will be changed to a reference too in the future.
 
 The implementation can return a negative or positive response (with payload) and the postman will take care to send it:
 
