@@ -8,12 +8,19 @@ We chose to document the ATtiny85, ATmega328p and STM32F407vg, since those are t
 
 It is planned to write a custom way of generating the documentation so that all available devices can be shown at the same time.
 
+
 ## Continuous Integration
 
 We have integrated Travis CI which runs unittest and compiles all examples.
 As you can see it passes:
 
 [![Build Status](https://travis-ci.org/roboterclubaachen/xpcc.svg?branch=develop)](https://travis-ci.org/roboterclubaachen/xpcc)
+
+
+## Developer Blog
+
+The [xpcc developer's blog](http://blog.xpcc.io) will provide in-depth articles on certain xpcc features and describe their implementation.
+The blog is hosted on Github and the source is [available here](https://github.com/roboterclubaachen/xpcc-blog).
 
 
 ## Architectures
