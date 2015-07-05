@@ -2,7 +2,6 @@ Here is a list of all feature branches with their description, contact, status a
 
 | Feature Branch   |      Contact      |  Status | Relevance | Description |
 |:---------|:-----------------:|:-------:|:---------:|-------------|
-| stm32_spi_slave |  Daniel | Orphaned | Low | SPI Slave implementation on the STM32F4. We have no interface for Slave operation of SPI or I2C. |
 | scons | Fabian | Orphaned | High | Refactored SCons tool for better structure. |
 | mchck | Kevin | Orphaned | Low | McHck support. Experimental. |
 | device_file_cleanup | Kevin | Orphaned | Medium | Device File code is not very clean, work will continue on feature/libray_builder |
