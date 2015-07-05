@@ -6,7 +6,7 @@ Contact: Niklas
 - xpcc has been successfully tested on the AVR AT90CAN, LPC1115, STM32F100 and STM32F101 microcontrollers,
 - the I2cMaster and SpiMaster will automatically decide when to call the configuration handler,
 - the I2cDevice and I2cTransaction classes have been adapted so that their usage in the device drivers is significantly simpler now,
-- our first pull request: [Christian Menard]() contributed the PCA9658 device driver!,
+- our first pull request: [Christian Menard](https://github.com/chrism333) contributed the PCA9658 device driver!,
 - more device drivers added or rewritten,
 - Coroutines have been renamed to Resumable Functions which more accurately describes their application,
 - new features have been added to XPCC (the protocol).
