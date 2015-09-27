@@ -9,4 +9,4 @@ Here is a list of all feature branches with their description, contact, status a
 | uart_dma | Niklas | Experiment | None | Experiment to see how a DMA supported IOStream could work. Will not be merged. |
 | stm32f072 | Kevin | Active | Medium | Support for STM32F072 and probably other F0s. |
 | stm32_cube_update | Niklas | Finished | High | Better and a lot more accurate Device File Generator for STM32, and update of header files for Cube lib. |
-
+| system_clock | Niklas | Active | High | Generic System Clock generator. |
