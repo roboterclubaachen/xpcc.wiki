@@ -1,5 +1,3 @@
-[Developer Summit 2012.](https://github.com/roboterclubaachen/xpcc/wiki/Developer-Summit-August-2012)
-
 [XPCC 3.0 ToDo List](https://github.com/roboterclubaachen/xpcc/wiki/xpcc-3.0)
 
 [Feature Branches](https://github.com/roboterclubaachen/xpcc/wiki/Feature-Branches-and-Other-Development)
