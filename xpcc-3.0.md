@@ -32,10 +32,10 @@ Create new examples from scratch in `/examples`.
 
 ### Architecture
 
-- [ ] `/src/xpcc/architecture/generated_platform_*` ~> outside of xpcc (with library builder)
+- [x] `/src/xpcc/architecture/generated_platform_*`
 - [x] as a first step generated platform to be moved to the build directory
 
-- [ ] all generated source files should in general not be placed directly to the build directory. It should be possible to define include pathes, that do not include files, which should not be included. Define something like a `src` folder inside the build folder for everything like `git_info`, `defines` and so on.
+- [x] all generated source files should in general not be placed directly to the build directory. It should be possible to define include pathes, that do not include files, which should not be included. Define something like a `src` folder inside the build folder for everything like `git_info`, `defines` and so on.
 
 - [x] `/src/xpcc/architecture/peripheral` ~> `/src/xpcc/architecture/interface`
 - [x] `/src/xpcc/architecture/platform/peripheral` ~> `/src/xpcc/architecture/platform/driver`
